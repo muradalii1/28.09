@@ -1,0 +1,14 @@
+C:\Users\ayazl\OneDrive\Desktop\task28.09\task28.09\bin\Debug\net10.0\task28.09.exe
+C:\Users\ayazl\OneDrive\Desktop\task28.09\task28.09\bin\Debug\net10.0\task28.09.deps.json
+C:\Users\ayazl\OneDrive\Desktop\task28.09\task28.09\bin\Debug\net10.0\task28.09.runtimeconfig.json
+C:\Users\ayazl\OneDrive\Desktop\task28.09\task28.09\bin\Debug\net10.0\task28.09.dll
+C:\Users\ayazl\OneDrive\Desktop\task28.09\task28.09\bin\Debug\net10.0\task28.09.pdb
+C:\Users\ayazl\OneDrive\Desktop\task28.09\task28.09\obj\Debug\net10.0\task28.09.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ayazl\OneDrive\Desktop\task28.09\task28.09\obj\Debug\net10.0\task28.09.AssemblyInfoInputs.cache
+C:\Users\ayazl\OneDrive\Desktop\task28.09\task28.09\obj\Debug\net10.0\task28.09.AssemblyInfo.cs
+C:\Users\ayazl\OneDrive\Desktop\task28.09\task28.09\obj\Debug\net10.0\task28.09.csproj.CoreCompileInputs.cache
+C:\Users\ayazl\OneDrive\Desktop\task28.09\task28.09\obj\Debug\net10.0\task28.09.dll
+C:\Users\ayazl\OneDrive\Desktop\task28.09\task28.09\obj\Debug\net10.0\refint\task28.09.dll
+C:\Users\ayazl\OneDrive\Desktop\task28.09\task28.09\obj\Debug\net10.0\task28.09.pdb
+C:\Users\ayazl\OneDrive\Desktop\task28.09\task28.09\obj\Debug\net10.0\task28.09.genruntimeconfig.cache
+C:\Users\ayazl\OneDrive\Desktop\task28.09\task28.09\obj\Debug\net10.0\ref\task28.09.dll
